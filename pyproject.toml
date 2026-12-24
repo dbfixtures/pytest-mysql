@@ -55,7 +55,7 @@ dev = [
     "pytest==9.2.0",
     "pytest-xdist==3.9.0",
     "towncrier==26.9.0",
-    "types-pymysql==1.2.4.20261204",
+    "types-pymysql==1.2.4.20261216",
 ]
 release = [
     "tbump==6.11.0",
